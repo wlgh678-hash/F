@@ -6,6 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o VoiceBubble.zip
+      - run: sed -i 's/48, 160, 48, 48/48, 400, 48, 48/' VoiceBubble/app/src/main/java/com/example/bubble/MainActivity.java
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
